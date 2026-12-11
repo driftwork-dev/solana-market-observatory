@@ -11,3 +11,7 @@ Real-time Solana DEX market-share analytics, trending vs. newly created pool int
 
 ## How Solana Is Used
 - **Live On-Chain Mint Authority Badges**: Verifies base token mint status directly against Solana Mainnet JSON-RPC (`getAccountInfo` `jsonParsed`) inside the analytics feed.
+
+## Screenshots
+![DEX Market Share & Efficiency](docs/screenshot-top.png)
+![Trending & New Pools](docs/screenshot-pools.png)
